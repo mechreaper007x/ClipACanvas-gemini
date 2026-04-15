@@ -1,0 +1,19 @@
+{
+  "name": "clipacanvas",
+  "version": "1.0.0",
+  "description": "Render HTML/CSS/JS animations to MP4 video via ClipACanvas MCP tools",
+  "mcpServers": {
+    "clipacanvas": {
+      "command": "uvx",
+      "args": ["clipacanvas-mcp"],
+      "env": {
+        "CLIPACANVAS_MAX_DURATION": "12",
+        "CLIPACANVAS_DEFAULT_WIDTH": "540",
+        "CLIPACANVAS_DEFAULT_HEIGHT": "960",
+        "CLIPACANVAS_DEFAULT_BITRATE": "5M",
+        "CLIPACANVAS_DEFAULT_FRAME_RATE": "60"
+      }
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
